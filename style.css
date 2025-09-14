@@ -1,0 +1,12 @@
+.Quehaceres{
+    color: rgb(184, 22, 141);
+    font-style: italic;
+}
+
+.cumplido{
+    background-color: green;
+}
+
+.fallido{
+    background-color: red;
+}
